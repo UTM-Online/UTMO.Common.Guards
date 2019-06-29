@@ -7,6 +7,6 @@
     <description>Common library for guard clauses</description>
   </metadata>
   <files>
-    <file src="$BasePath$\drop\UTMO.Common.Guards\bin\$ReleaseType$\netstandard2.0\UTMO.Common.Guards.dll" target="lib\netstandard2.0"/>
+    <file src="$BasePath$\guards\drop\UTMO.Common.Guards\bin\$ReleaseType$\netstandard2.0\UTMO.Common.Guards.dll" target="lib\netstandard2.0"/>
   </files>
 </package>
